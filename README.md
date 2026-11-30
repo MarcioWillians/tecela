@@ -1,6 +1,6 @@
 # Tecelã — Fio a fio, tecendo as linhas da vida escolar
 
-Versão 1.12 · Autor e idealizador: Márcio Willians Barreto de Andrade · marciowillians@gmail.com
+Versão 1.14 · Autor e idealizador: Márcio Willians Barreto de Andrade · marciowillians@gmail.com
 Software livre: GNU GPL versão 3, com termos adicionais (arquivo `LICENSE`). Toda cópia deve manter visível o aviso “Tecelã — criada por Márcio Willians Barreto de Andrade”, e versões modificadas devem se identificar como diferentes da original e informar que o autor original não tem responsabilidade sobre as alterações. Bibliotecas e fontes: veja no app, em Ajuda → Créditos e licenças.
 
 A Tecelã é um app em um único arquivo HTML, offline, para a professora ou o professor de classe Waldorf registrar anotações, observações do período, atas, vivências, perfis, o conselho de classe, o planejamento e o acompanhamento das crianças e das famílias, e tecer com esses fios o Boletim Descritivo de cada criança.
@@ -21,6 +21,8 @@ Para trocar material com colegas, use **Ajustes e arquivo → Partilha pedagógi
 
 Fotos e documentos escaneados (a ata assinada, a caderneta, bilhetes) ficam em **A turma → Digitalizados**, em álbuns, ligados à criança, à ata, à vivência ou à reunião; as fotos são reduzidas sozinhas e o PDF vai até 3 MB. São, de longe, o que mais ocupa espaço no arquivo: a Tecelã mostra o peso ao incluir e em Ajustes → Armazenamento. Eles nunca entram na partilha.
 
+A **busca** (no alto de todas as telas, ou Ctrl+K) mostra uma linha por lugar onde a palavra aparece, com o nome do lugar (“Boletim · Matemática”); ao tocar, o registro abre já no campo, com a seção destacada e o cursor logo depois da palavra.
+
 O manual completo está dentro do app, em Ajuda.
 
 ## O que tem aqui
@@ -39,12 +41,14 @@ O manual completo está dentro do app, em Ajuda.
 
 ## Para alterar
 
-1. Edite os arquivos em `src/`.
-2. Rode `python3 build.py`.
-3. Rode os testes (precisam do Playwright), por exemplo `LOG=log.txt node testes/teste-v112.js`:
+1. Edite os arquivos em `src/`. O código segue o estilo do Prettier (`.prettierrc.json`; os dados gerados por `ferramentas/` ficam de fora, em `.prettierignore`): rode `prettier --write "src/*.js" "testes/*.js"` antes de entregar.
+2. Rode `python3 build.py`. Se o `esbuild` estiver instalado, o `build.py` tira espaços e comentários do JavaScript, e o HTML fica menor. Sem ele, ou com `python3 build.py --legivel`, o HTML sai legível, um pouco maior, e funciona igual. O `build.py` para com erro se algum marcador (`__LOGO_H__`, `__LOGO_V__`, `__LICENCA__`) não for substituído.
+3. Rode todos os testes (precisam do Playwright): `node testes/rodar.js`. Ele roda um por um, mostra um resumo e sai com erro se algum falhar; `node testes/rodar.js v114 fluxo` roda só os que têm esses pedaços no nome, e `APP=caminho/Tecela.html node testes/rodar.js` testa outro arquivo. Os registros ficam em `testes/saida/logs/`.
+   - `apoio.js`: apoio comum. Os testes esperam o app ficar quieto (temporizadores curtos, banco, criptografia, leitura de arquivos, imagens e fila de gravação) em vez de tempos fixos;
+   - `dados/`: arquivos `.tecela` **fictícios** gerados pela 1.13 a partir do modelo de demonstração, com digitalizados de teste, sem senha e com a senha `senha-ficticia-2026`;
    - `teste-demo.js`: percorre o modelo e gera DOCX e PDF;
    - `teste-fluxo.js`: primeiro uso, senha, arquivo, virada do ano;
    - `teste-varredura.js`: todas as telas no computador, no celular e no tablet com tema escuro;
    - `teste-partilha.js`: Partilha pedagógica (inclusive a classificação obrigatória de toda coleção e campo);
-   - `teste-novidades.js` e `teste-v12.js` a `teste-v112.js`: as funções de cada versão (no `teste-v12`, `DOCX=pasta` com boletins **fictícios** testa o importador). O `teste-v112.js` cobre o painel de conferência que abre o boletim na seção, o botão Copiar das seções, o nome do arquivo e a tela inicial no celular.
-4. Antes de entregar, rode todos e confira que nenhum aponta erro.
+   - `teste-novidades.js` e `teste-v12.js` a `teste-v114.js`: as funções de cada versão (no `teste-v12`, `DOCX=pasta` com boletins **fictícios** testa o importador). O `teste-v114.js` abre os arquivos de `dados/` e confere, registro por registro, que nada se perdeu (no banco do navegador e depois de recarregar). Ele também simula falhas do navegador no meio da gravação (ao abrir arquivo, ao ligar e ao desligar a senha), a página escondida no celular, o alerta de falha, o teclado, as janelas, as caixas de texto no celular e a biblioteca do Word sob demanda.
+4. Antes de entregar, confira que `node testes/rodar.js` termina com “Todos os testes passaram”. A pasta `testes/saida/` é gerada pelos testes e não vai no zip do projeto.
