@@ -1,6 +1,6 @@
 # Tecelã — Fio a fio, tecendo as linhas da vida escolar
 
-Versão 1.15 · Autor e idealizador: Márcio Willians Barreto de Andrade · marciowillians@gmail.com
+Versão 1.16 · Autor e idealizador: Márcio Willians Barreto de Andrade · marciowillians@gmail.com
 Software livre: GNU GPL versão 3, com termos adicionais (arquivo `LICENSE`). Toda cópia deve manter visível o aviso “Tecelã — criada por Márcio Willians Barreto de Andrade”, e versões modificadas devem se identificar como diferentes da original e informar que o autor original não tem responsabilidade sobre as alterações. Bibliotecas e fontes: veja no app, em Ajuda → Créditos e licenças.
 
 A Tecelã é um app em um único arquivo HTML, offline, para a professora ou o professor de classe Waldorf registrar anotações, observações do período, atas, vivências, perfis, o conselho de classe, o planejamento e o acompanhamento das crianças e das famílias, e tecer com esses fios o Boletim Descritivo de cada criança.
@@ -22,6 +22,8 @@ Para trocar material com colegas, use **Ajustes e arquivo → Partilha pedagógi
 Fotos e documentos escaneados (a ata assinada, a caderneta, bilhetes) ficam em **A turma → Digitalizados**, em álbuns, ligados à criança, à ata, à vivência ou à reunião; as fotos são reduzidas sozinhas e o PDF vai até 3 MB. São, de longe, o que mais ocupa espaço no arquivo: a Tecelã mostra o peso ao incluir e em Ajustes → Armazenamento. Eles nunca entram na partilha.
 
 A **busca** (no alto de todas as telas, ou Ctrl+K) mostra uma linha por lugar onde a palavra aparece, com o nome do lugar (“Boletim · Matemática”); ao tocar, o registro abre já no campo, com a seção destacada e o cursor logo depois da palavra.
+
+O **termo de uso** (dados, LGPD, contratos de trabalho, Partilha pedagógica e saída da escola) aparece resumido na tela inicial e completo na Biblioteca e em Ajustes; o texto está em `src/termo.js`.
 
 O manual completo está dentro do app, em Ajuda.
 
@@ -50,6 +52,7 @@ O manual completo está dentro do app, em Ajuda.
    - `teste-fluxo.js`: primeiro uso, senha, arquivo, virada do ano;
    - `teste-varredura.js`: todas as telas no computador, no celular e no tablet com tema escuro;
    - `teste-partilha.js`: Partilha pedagógica (inclusive a classificação obrigatória de toda coleção e campo);
-   - `teste-novidades.js` e `teste-v12.js` a `teste-v115.js`: as funções de cada versão (no `teste-v12`, `DOCX=pasta` com boletins **fictícios** testa o importador). O `teste-v114.js` abre os arquivos de `dados/` e confere, registro por registro, que nada se perdeu (no banco do navegador e depois de recarregar). Ele também simula falhas do navegador no meio da gravação (ao abrir arquivo, ao ligar e ao desligar a senha), a página escondida no celular, o alerta de falha, o teclado, as janelas, as caixas de texto no celular e a biblioteca do Word sob demanda.
+   - `teste-novidades.js` e `teste-v12.js` a `teste-v116.js`: as funções de cada versão (no `teste-v12`, `DOCX=pasta` com boletins **fictícios** testa o importador). O `teste-v114.js` abre os arquivos de `dados/` e confere, registro por registro, que nada se perdeu (no banco do navegador e depois de recarregar). Ele também simula falhas do navegador no meio da gravação (ao abrir arquivo, ao ligar e ao desligar a senha), a página escondida no celular, o alerta de falha, o teclado, as janelas, as caixas de texto no celular e a biblioteca do Word sob demanda.
    - `teste-v115.js`: finalizar os boletins com faltas ou sem faltas (um e todos de uma vez; a frase sai, a impressão digital confere, turma sem seção das faltas).
+   - `teste-v116.js`: termo de uso (resumo e aceite na tela inicial, uma vez por aparelho e de novo se o termo mudar; texto completo na Biblioteca e em Ajustes), “Encerrar o vínculo com a escola”, aviso na Partilha pedagógica.
 4. Antes de entregar, confira que `node testes/rodar.js` termina com “Todos os testes passaram”. A pasta `testes/saida/` é gerada pelos testes e não vai no zip do projeto.
