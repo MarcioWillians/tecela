@@ -1,6 +1,6 @@
 # Tecelã — Fio a fio, tecendo as linhas da vida escolar
 
-Versão 1.14 · Autor e idealizador: Márcio Willians Barreto de Andrade · marciowillians@gmail.com
+Versão 1.15 · Autor e idealizador: Márcio Willians Barreto de Andrade · marciowillians@gmail.com
 Software livre: GNU GPL versão 3, com termos adicionais (arquivo `LICENSE`). Toda cópia deve manter visível o aviso “Tecelã — criada por Márcio Willians Barreto de Andrade”, e versões modificadas devem se identificar como diferentes da original e informar que o autor original não tem responsabilidade sobre as alterações. Bibliotecas e fontes: veja no app, em Ajuda → Créditos e licenças.
 
 A Tecelã é um app em um único arquivo HTML, offline, para a professora ou o professor de classe Waldorf registrar anotações, observações do período, atas, vivências, perfis, o conselho de classe, o planejamento e o acompanhamento das crianças e das famílias, e tecer com esses fios o Boletim Descritivo de cada criança.
@@ -50,5 +50,6 @@ O manual completo está dentro do app, em Ajuda.
    - `teste-fluxo.js`: primeiro uso, senha, arquivo, virada do ano;
    - `teste-varredura.js`: todas as telas no computador, no celular e no tablet com tema escuro;
    - `teste-partilha.js`: Partilha pedagógica (inclusive a classificação obrigatória de toda coleção e campo);
-   - `teste-novidades.js` e `teste-v12.js` a `teste-v114.js`: as funções de cada versão (no `teste-v12`, `DOCX=pasta` com boletins **fictícios** testa o importador). O `teste-v114.js` abre os arquivos de `dados/` e confere, registro por registro, que nada se perdeu (no banco do navegador e depois de recarregar). Ele também simula falhas do navegador no meio da gravação (ao abrir arquivo, ao ligar e ao desligar a senha), a página escondida no celular, o alerta de falha, o teclado, as janelas, as caixas de texto no celular e a biblioteca do Word sob demanda.
+   - `teste-novidades.js` e `teste-v12.js` a `teste-v115.js`: as funções de cada versão (no `teste-v12`, `DOCX=pasta` com boletins **fictícios** testa o importador). O `teste-v114.js` abre os arquivos de `dados/` e confere, registro por registro, que nada se perdeu (no banco do navegador e depois de recarregar). Ele também simula falhas do navegador no meio da gravação (ao abrir arquivo, ao ligar e ao desligar a senha), a página escondida no celular, o alerta de falha, o teclado, as janelas, as caixas de texto no celular e a biblioteca do Word sob demanda.
+   - `teste-v115.js`: finalizar os boletins com faltas ou sem faltas (um e todos de uma vez; a frase sai, a impressão digital confere, turma sem seção das faltas).
 4. Antes de entregar, confira que `node testes/rodar.js` termina com “Todos os testes passaram”. A pasta `testes/saida/` é gerada pelos testes e não vai no zip do projeto.
