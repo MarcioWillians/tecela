@@ -1,6 +1,6 @@
 # Tecelã — Fio a fio, tecendo as linhas da vida escolar
 
-Versão 1.17.1 · Autor e idealizador: Márcio Willians Barreto de Andrade · marciowillians@gmail.com
+Versão 1.17.2 · Autor e idealizador: Márcio Willians Barreto de Andrade · marciowillians@gmail.com
 Software livre: GNU GPL versão 3, com termos adicionais (arquivo `LICENSE`). Toda cópia deve manter visível o aviso “Tecelã — criada por Márcio Willians Barreto de Andrade”, e versões modificadas devem se identificar como diferentes da original e informar que o autor original não tem responsabilidade sobre as alterações. Bibliotecas e fontes: veja no app, em Ajuda → Créditos e licenças.
 
 A Tecelã é um app em um único arquivo HTML, offline, para a professora ou o professor de classe Waldorf registrar anotações, observações do período, atas, vivências, perfis, o conselho de classe, o planejamento e o acompanhamento das crianças e das famílias, e tecer com esses fios o Boletim Descritivo de cada criança.
@@ -57,4 +57,6 @@ O manual completo está dentro do app, em Ajuda.
    - `teste-v116.js`: termo de uso (resumo e aceite na tela inicial, uma vez por aparelho e de novo se o termo mudar; texto completo na Biblioteca e em Ajustes), “Encerrar o vínculo com a escola”, aviso na Partilha pedagógica.
    - `teste-v117.js`: pautas de reunião (comunicado, canhoto, “Seguir para a ata”, busca, partilha) e a atualização do banco da versão 6 para a 7 (coleção `pautas`) sem perder dados.
    - `teste-v1171.js`: pauta e ata sem subtipo (ao criar, ao editar e ao seguir para a ata).
-4. Antes de entregar, confira que `node testes/rodar.js` termina com “Todos os testes passaram”. A pasta `testes/saida/` é gerada pelos testes e não vai no zip do projeto.
+   - `teste-v1172.js`: arquivo `.tecela` alterado fora da Tecelã (recusado ao abrir, sem e com senha; logotipo, cor e digitalizado retirados; nenhum script executa), o modelo e os arquivos da 1.13 continuam abrindo, registro excluído logo depois de digitar não volta, falha ao excluir mostra o alerta, partilha com série adulterada.
+   - Todo teste grava uma linha `ok …` ou `ERRO …` por verificação e sai com código 1 se algo falhar; é isso que o `rodar.js` conta.
+4. Antes de entregar, confira que `node testes/rodar.js` termina com “Todos os testes passaram”. As pastas `testes/saida/` (gerada pelos testes) e `__pycache__/` não vão no zip do projeto.
