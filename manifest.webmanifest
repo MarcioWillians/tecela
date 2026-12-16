@@ -1,0 +1,17 @@
+{
+  "name": "Bem-te-vi: exercícios em casa",
+  "short_name": "Bem-te-vi",
+  "description": "Movimento e mobilidade em todas as idades! Exercícios simples para fazer em casa, com narração, lembretes de água e uma árvore que cresce com você.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbf6ea",
+  "theme_color": "#1f6b52",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
