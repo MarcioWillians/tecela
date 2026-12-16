@@ -1,49 +1,55 @@
-Bem-te-vi — exercícios simples para fazer em casa
-Copyright (C) 2026 Márcio Willians Barreto de Andrade
+Tecelã — Fio a fio, tecendo as linhas da vida escolar
+Copyright (C) 2026 Márcio Willians Barreto de Andrade <marciowillians@gmail.com>
 
-Idealização e autoria de Márcio Willians Barreto de Andrade.
+Este programa é software livre: você pode redistribuí-lo e/ou modificá-lo nos
+termos da Licença Pública Geral GNU (GNU GPL), versão 3, publicada pela Free
+Software Foundation, com os termos adicionais abaixo, permitidos pela seção 7
+da licença. Este programa é distribuído na esperança de ser útil, mas SEM
+NENHUMA GARANTIA, nem mesmo a garantia implícita de COMERCIABILIDADE ou de
+ADEQUAÇÃO A UM FIM ESPECÍFICO. O texto completo da licença, em inglês (a versão
+que vale juridicamente), vem logo depois dos termos adicionais.
 
-Este programa é software livre: você pode redistribuí-lo e/ou modificá-lo
-sob os termos da Licença Pública Geral GNU (GNU GPL), versão 3, publicada
-pela Free Software Foundation, com os termos adicionais abaixo, permitidos
-pela seção 7 da licença.
+TERMOS ADICIONAIS (seção 7 da GNU GPL versão 3)
 
-Este programa é distribuído na esperança de que seja útil, mas SEM QUALQUER
-GARANTIA, nem mesmo a garantia implícita de COMERCIALIZAÇÃO ou de ADEQUAÇÃO
-A UM FIM ESPECÍFICO. O Bem-te-vi é um incentivo ao movimento e não substitui
-a avaliação e o acompanhamento de profissionais de saúde.
+1. Atribuição de autoria (seção 7, alínea b). Toda cópia da Tecelã, modificada
+   ou não, deve manter, de forma clara e visível, na tela inicial do programa e
+   na página de Créditos (os "Avisos Legais Apropriados" da licença), o aviso:
+   "Tecelã — criada por Márcio Willians Barreto de Andrade."
+   Esse aviso não pode ser removido, escondido nem alterado.
 
-===========================================================================
-TERMOS ADICIONAIS (seção 7 da GNU GPL v3)
-===========================================================================
+2. Versões modificadas (seção 7, alínea c). Uma versão modificada deve:
+   a) ser identificada como diferente da original, com outro nome ou com a
+      indicação "versão modificada da Tecelã", na tela inicial e nos Créditos;
+   b) informar, no mesmo lugar, que o autor original não tem responsabilidade
+      sobre as alterações feitas por terceiros;
+   c) não ser apresentada como se fosse a versão original nem como se tivesse
+      o apoio ou a aprovação do autor original.
 
-1. Atribuição. Toda cópia, integral ou modificada, deve manter visível, na
-   tela do aplicativo e na seção de créditos ou autoria do manual, o aviso:
-   "Bem-te-vi — idealização e autoria de Márcio Willians Barreto de Andrade."
+3. Garantia (seção 7, alínea a). A isenção de garantia e a limitação de
+   responsabilidade das seções 15 e 16 da licença valem também para estes
+   termos.
 
-2. Versões modificadas. Quem distribuir uma versão modificada deve:
-   a) identificá-la de forma clara como diferente da versão original;
-   b) informar que o autor original não é responsável pelas modificações;
-   c) não apresentá-la como aprovada ou endossada pelo autor original.
+DECLARAÇÃO DO AUTOR (não é condição da licença)
+O autor apoia o software livre como ferramenta de inclusão social e digital e é
+contra a pirataria: use, estude, modifique e compartilhe a Tecelã dentro desta
+licença, e respeite as licenças dos programas e das obras que você usa.
 
-3. Garantia e responsabilidade. A ausência de garantia e os limites de
-   responsabilidade das seções 15 e 16 da GNU GPL v3 aplicam-se integralmente,
-   inclusive ao uso do aplicativo como apoio à atividade física.
+-------------------------------------------------------------------------------
 
-ADDITIONAL TERMS (summary in English)
+ADDITIONAL TERMS (section 7 of the GNU GPL version 3) — English summary
 
-1. Attribution: every copy must keep visible, in the app screen and in the
-   credits/authorship section of the manual, the notice "Bem-te-vi —
-   idealização e autoria de Márcio Willians Barreto de Andrade."
-2. Modified versions must be clearly marked as different from the original,
-   state that the original author is not responsible for the changes, and
-   must not be presented as endorsed by the original author.
-3. The disclaimer of warranty and limitation of liability (sections 15 and 16
-   of the GNU GPL v3) apply in full.
+1. Attribution (section 7(b)): every copy, modified or not, must keep the notice
+   "Tecelã — criada por Márcio Willians Barreto de Andrade." clearly visible on
+   the program's start screen and on its Credits page (its Appropriate Legal
+   Notices).
+2. Modified versions (section 7(c)) must be marked as different from the
+   original (another name, or "modified version of Tecelã"), must state that
+   the original author is not responsible for the changes, and must not be
+   presented as the original or as endorsed by the original author.
+3. The disclaimer of warranty and limitation of liability (sections 15 and 16)
+   also apply to these terms.
 
-===========================================================================
-TEXTO COMPLETO DA GNU GENERAL PUBLIC LICENSE, VERSÃO 3
-===========================================================================
+===============================================================================
 
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
